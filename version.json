@@ -1,25 +1,25 @@
 {
-  "version": "1.0.42",
+  "version": "1.0.43",
   "pubDate": "2026-11-29",
   "downloads": [
     {
       "name": "国内高速直链（推荐）",
-      "url": "https://moyupet.top/dl/v1.0.42/moyu-pet_1.0.42_x64-setup.exe",
+      "url": "https://moyupet.top/dl/v1.0.43/moyu-pet_1.0.43_x64-setup.exe",
       "recommended": true
     },
     {
       "name": "GitHub 官方直链",
-      "url": "https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.42/moyu-pet_1.0.42_x64-setup.exe"
+      "url": "https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.43/moyu-pet_1.0.43_x64-setup.exe"
     }
   ],
   "force": false,
-  "releasePage": "https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.42",
+  "releasePage": "https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.43",
   "notes": [
-    "【架构升级】拆分 4 大高频独立页面与共享 LLM 流/全局非阻塞 Toast 引擎，全面清除原生阻塞弹窗，实时秒薪零卡顿",
-    "【大附件加密磁盘外迁】简历证件照与知识库长文/附件自动加密落盘至分微信号隔离目录，根治 5MB 配额限制并支持 state.json 灾备自愈与备份无损还原",
-    "【体验与性能打磨】健康页新增近期提醒日志、劳动法页补全高频法条索引、支持切回手动输入模型名与自由删除消费等价物、桌宠降耗 75% 且适配多屏 DPI",
-    "【边缘与底层清理】移除废弃 P0 原型命令、修复微信付费状态匿名心跳统计、加固 Cloudflare 边缘限流与安全响应头"
+    "【东方玄幻系统觉醒大片】重制全屏无边框系统觉醒开场，支持 2,200 颗星海粒子实时凝字、全片声画同字配音、3 张 16:9 宽银幕专属主视觉 CG 与「东方天命 · 迎风起势交响版」原生交响配乐",
+    "【破界碎裂与子弹时间重组】点击开启天命系统触发爆金 SSR 体积圣光、无规则 3D 厚玻璃 Voronoi 碎裂、0.93 秒浮空子弹时间悬停与 2,200 颗星海凝形展开最大化控制中心",
+    "【6 大搭子专属迎宾语音与互动】待机主舞台精简为单行一字排开，待机页与觉醒选人页点选 6 位搭子均触发专属角色台词语音、光带字幕条与实时弹跳响应，并支持瞬时打断零重叠",
+    "【收起-重播-破界展开完整闭环】在控制中心点击重播系统觉醒大片时先收起并隐去控制中心，片尾再通过破界星海动画丝滑展开，仪式感一气呵成"
   ],
   "minVersion": "1.0.0",
-  "sha256": "d153fa556202cf0ab9a856c71483075bc43d91d83d17d3f273a25262206b0375"
+  "sha256": "85dd132f019e7216359d51a02b3ec2d3fe504162eb2fb2b8fe8e170263fc9799"
 }
