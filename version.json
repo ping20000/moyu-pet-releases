@@ -1,24 +1,25 @@
 {
-  "version": "1.0.41",
+  "version": "1.0.42",
   "pubDate": "2026-11-29",
   "downloads": [
     {
       "name": "国内加速直链（推荐）",
-      "url": "https://gh-proxy.com/https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.41/moyu-pet_1.0.41_x64-setup.exe",
+      "url": "https://gh-proxy.com/https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.42/moyu-pet_1.0.42_x64-setup.exe",
       "recommended": true
     },
     {
       "name": "GitHub 官方直链",
-      "url": "https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.41/moyu-pet_1.0.41_x64-setup.exe"
+      "url": "https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.42/moyu-pet_1.0.42_x64-setup.exe"
     }
   ],
   "force": false,
-  "releasePage": "https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.41",
+  "releasePage": "https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.42",
   "notes": [
-    "专业薪资与劳动法全面升级：支持 20:00~08:00 等跨午夜夜班排班与实时秒薪计费；补齐个税 7 项专项附加扣除（新增大病医疗、非独生子女赡养老人自定义额度、继续教育类型选择），新增广州/深圳 2026 五险一金上下限预设并真正生效；支持「手动补录加班」与「N / N+1 / 2N 离职补偿与未休年假测算器」；修复全国薪资对标省份排名并新增 19 大行业对标卡片",
-    "简历导出与文件解析引擎升级：简历长图导出升级为双遍自适应高度（告别静默截断），全面支持双栏侧边栏与时间轴模板、证件照绘制与资格证书模块；修复 PDF 打印 iframe 过早销毁问题；修复 RTF 中文 GBK 乱码、补充 DOCX 页眉姓名电话提取并拦截图片格式防乱码",
-    "8 款摸鱼小游戏高刷帧率与老板键体验精修：钓鱼、修仙、赛车全面切换为真实时间步长（120Hz/144Hz 高刷屏不再加速），补齐全部定时器与语音卸载清理（切屏/老板键彻底零残音）；赛车新增暂停键与撞车爆炸余韵动画；斗地主修复三带一播报牌点并优化 AI 不再误拆王炸/对子；消消乐精准判定 4/5 连爆破；坦克大战修复水上破船卡死与空转耗电；扫雷与大亨细节全面打磨"
+    "【架构升级】拆分 4 大高频独立页面与共享 LLM 流/全局非阻塞 Toast 引擎，全面清除原生阻塞弹窗，实时秒薪零卡顿",
+    "【大附件加密磁盘外迁】简历证件照与知识库长文/附件自动加密落盘至分微信号隔离目录，根治 5MB 配额限制并支持 state.json 灾备自愈与备份无损还原",
+    "【体验与性能打磨】健康页新增近期提醒日志、劳动法页补全高频法条索引、支持切回手动输入模型名与自由删除消费等价物、桌宠降耗 75% 且适配多屏 DPI",
+    "【边缘与底层清理】移除废弃 P0 原型命令、修复微信付费状态匿名心跳统计、加固 Cloudflare 边缘限流与安全响应头"
   ],
   "minVersion": "1.0.0",
-  "sha256": "a476ecbc9310164342aad9e17ba304a0547804629a9489260b4e2c54a8eb7295"
+  "sha256": "d153fa556202cf0ab9a856c71483075bc43d91d83d17d3f273a25262206b0375"
 }
