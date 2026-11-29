@@ -1,24 +1,24 @@
 {
-  "version": "1.0.40",
+  "version": "1.0.41",
   "pubDate": "2026-11-29",
   "downloads": [
     {
       "name": "国内加速直链（推荐）",
-      "url": "https://gh-proxy.com/https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.40/moyu-pet_1.0.40_x64-setup.exe",
+      "url": "https://gh-proxy.com/https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.41/moyu-pet_1.0.41_x64-setup.exe",
       "recommended": true
     },
     {
       "name": "GitHub 官方直链",
-      "url": "https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.40/moyu-pet_1.0.40_x64-setup.exe"
+      "url": "https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.41/moyu-pet_1.0.41_x64-setup.exe"
     }
   ],
   "force": false,
-  "releasePage": "https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.40",
+  "releasePage": "https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.41",
   "notes": [
-    "全系统安全底座与数据防丢加固：修复 Windows 凭据库异常防误覆盖主密钥、微信原生 Win32 路径检测兼容中文自定义目录与 D 盘/OneDrive「文档」迁移、支持开机 `--silent` 真静默自启；补齐桌宠/悬浮卡片微信锁屏与防窥门禁，锁屏新增「已绑定微信验证找回」防锁死；升级外链协议白名单与更新包强制 64 位流式 SHA-256 校验",
-    "数据备份与多微信隔离彻底闭环：修复备份默认「智能合并」可能丢失加班记录/修仙/大亨存档/考勤标记的问题并支持嵌套设置深度合并与文件拖拽导入；客服云端消息按微信号指纹隔离防同机串号；云端授权恢复优先选择最长有效期令牌；清理全部遗留角色旧名与汇报套话",
-    "核心日常体验打通：修复删除加班记录自动复活与自定义时区加班提醒偏移；AI狗头军师彻底接入个人知识库分词 RAG、新增「停止生成」按钮并消除流式监听泄漏与重复发问；知识库支持实时 Markdown 排版预览；打通岗位「按此 JD 一键定制简历」传参与应届生零履历导入，修复修仙 AI 奇遇与职场大亨 CTO 头像/团建软锁"
+    "专业薪资与劳动法全面升级：支持 20:00~08:00 等跨午夜夜班排班与实时秒薪计费；补齐个税 7 项专项附加扣除（新增大病医疗、非独生子女赡养老人自定义额度、继续教育类型选择），新增广州/深圳 2026 五险一金上下限预设并真正生效；支持「手动补录加班」与「N / N+1 / 2N 离职补偿与未休年假测算器」；修复全国薪资对标省份排名并新增 19 大行业对标卡片",
+    "简历导出与文件解析引擎升级：简历长图导出升级为双遍自适应高度（告别静默截断），全面支持双栏侧边栏与时间轴模板、证件照绘制与资格证书模块；修复 PDF 打印 iframe 过早销毁问题；修复 RTF 中文 GBK 乱码、补充 DOCX 页眉姓名电话提取并拦截图片格式防乱码",
+    "8 款摸鱼小游戏高刷帧率与老板键体验精修：钓鱼、修仙、赛车全面切换为真实时间步长（120Hz/144Hz 高刷屏不再加速），补齐全部定时器与语音卸载清理（切屏/老板键彻底零残音）；赛车新增暂停键与撞车爆炸余韵动画；斗地主修复三带一播报牌点并优化 AI 不再误拆王炸/对子；消消乐精准判定 4/5 连爆破；坦克大战修复水上破船卡死与空转耗电；扫雷与大亨细节全面打磨"
   ],
   "minVersion": "1.0.0",
-  "sha256": "b86f5f15b5bddd1c8eec6abdcef49fb740b4b2cc24b5c1e6acc101a9d0678588"
+  "sha256": "a476ecbc9310164342aad9e17ba304a0547804629a9489260b4e2c54a8eb7295"
 }
