@@ -1,24 +1,23 @@
 {
-  "version": "1.0.44",
-  "pubDate": "2026-11-29",
+  "version": "1.0.45",
+  "pubDate": "2026-11-30",
   "downloads": [
     {
       "name": "国内高速直链（推荐）",
-      "url": "https://moyupet.top/dl/v1.0.44/moyu-pet_1.0.44_x64-setup.exe",
+      "url": "https://moyupet.top/dl/v1.0.45/moyu-pet_1.0.45_x64-setup.exe",
       "recommended": true
     },
     {
       "name": "GitHub 官方直链",
-      "url": "https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.44/moyu-pet_1.0.44_x64-setup.exe"
+      "url": "https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.45/moyu-pet_1.0.45_x64-setup.exe"
     }
   ],
   "force": false,
-  "releasePage": "https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.44",
+  "releasePage": "https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.45",
   "notes": [
-    "【纯净首启单舞台修复】新增 Rust 内核级觉醒舞台独占锁，彻底杜绝首次打开或安装完成拉起觉醒大片时背后提前露出发虚的控制中心窗口，首启与重播 100% 一致纯净",
-    "【覆盖升级幽灵弹窗修复】冷启动消费待更新弹窗缓存及跨窗更新事件时强制校验版本号，根治升级重启后 60 秒内误弹过期更新窗的问题",
-    "【包含 v1.0.43 全部升级】完整保留东方天命交响觉醒大片、3D 厚玻璃 Voronoi 碎裂与子弹时间星海重组、6 大搭子专属语音台词及收起-重播-破界展开闭环"
+    "【新源码仓库迁移验证版】由独立源码工作区从零完成全量构建、前后端 372 项测试与 NSIS 打包发布全链路验证",
+    "【纯净首启与完整闭环】包含 Rust 内核级觉醒舞台独占锁、覆盖升级过期更新窗拦截、东方天命交响觉醒大片、3D 厚玻璃碎裂子弹时间星海重组与 6 位搭子专属语音互动"
   ],
   "minVersion": "1.0.0",
-  "sha256": "5445e8b3f808738a42607d948c952e4976d91364bb400fd8b33d3d742675a574"
+  "sha256": "b2515425a7630f6c771c142ba05164c407442176a1f6b3c41e0e07b32591d725"
 }
