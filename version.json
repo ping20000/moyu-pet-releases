@@ -1,23 +1,24 @@
 {
-  "version": "1.0.45",
-  "pubDate": "2026-11-30",
+  "version": "1.0.46",
+  "pubDate": "2026-12-06",
   "downloads": [
     {
       "name": "国内高速直链（推荐）",
-      "url": "https://moyupet.top/dl/v1.0.45/moyu-pet_1.0.45_x64-setup.exe",
+      "url": "https://moyupet.top/dl/v1.0.46/moyu-pet_1.0.46_x64-setup.exe",
       "recommended": true
     },
     {
       "name": "GitHub 官方直链",
-      "url": "https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.45/moyu-pet_1.0.45_x64-setup.exe"
+      "url": "https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.46/moyu-pet_1.0.46_x64-setup.exe"
     }
   ],
   "force": false,
-  "releasePage": "https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.45",
+  "releasePage": "https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.46",
   "notes": [
-    "【新源码仓库迁移验证版】由独立源码工作区从零完成全量构建、前后端 372 项测试与 NSIS 打包发布全链路验证",
-    "【纯净首启与完整闭环】包含 Rust 内核级觉醒舞台独占锁、覆盖升级过期更新窗拦截、东方天命交响觉醒大片、3D 厚玻璃碎裂子弹时间星海重组与 6 位搭子专属语音互动"
+    "全新 6 位桌宠实机交互与专属退场动画：双手敲键盘与鼠标实时联动，支持 3D 双摇杆手柄、数位板、八卦天书阵及水墨化鲲、旋风、天雷渡劫等 6 套换班退场特效",
+    "新增输密码自动捂眼护盾、全屏游戏自动降频、127.0.0.1 本地 OBS 透明源与本机 AI MCP 状态联动",
+    "剥离未启用的手机联动模块并清理冗余代码，全站统一桌宠称呼，修复多项界面与交互细节"
   ],
   "minVersion": "1.0.0",
-  "sha256": "b2515425a7630f6c771c142ba05164c407442176a1f6b3c41e0e07b32591d725"
+  "sha256": "a7b1a0922f2054f0af0e0e166719184226ef169f64c514ae46129309c3142b3c"
 }
