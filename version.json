@@ -1,26 +1,24 @@
 {
-  "version": "1.0.48",
+  "version": "1.0.49",
   "pubDate": "2026-12-07",
   "downloads": [
     {
       "name": "国内高速直链（推荐）",
-      "url": "https://moyupet.top/dl/v1.0.48/moyu-pet_1.0.48_x64-setup.exe",
+      "url": "https://moyupet.top/dl/v1.0.49/moyu-pet_1.0.49_x64-setup.exe",
       "recommended": true
     },
     {
       "name": "GitHub 官方直链",
-      "url": "https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.48/moyu-pet_1.0.48_x64-setup.exe"
+      "url": "https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.49/moyu-pet_1.0.49_x64-setup.exe"
     }
   ],
   "force": false,
-  "releasePage": "https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.48",
+  "releasePage": "https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.49",
   "notes": [
-    "新增「默认桌宠 / 经典 36 帧」双模式自由切换：桌宠快捷控板与控制中心衣帽间均可一键切换，默认使用全新键鼠实动桌宠，同时完整保留原有经典 36 帧动作体系",
-    "修复已激活用户打开软件授权面板时左侧支付二维码停留在「生成专属支付码中...」的问题，并新增生成失败一键重试",
-    "优化全体桌宠默认装扮：默认关闭耳机佩戴档位、默认数位板外设、键盘默认面向桌宠，并默认开启打字机械轴音效",
-    "修复控制中心待机圆环、列表与经典动作图集中「玄墨纸灵」缺少手臂的问题，补齐完整广袖双手立绘与 16 套动画图集",
-    "修复直播桌宠捕获窗（绿幕/蓝幕）不显示按键气泡与纸灵讲道金文的问题，并支持窗口任意拉伸与最大化全屏等比例高清缩放"
+    "升级授权安全校验体系：新增 Rust 原生底层 Ed25519 离线签名双重校验与防篡改保护，已付费用户无感升级、授权权益与本地数据 100% 完整保留",
+    "新增云端账号安全状态同步与签名回执核验：保持正常付费用户离线可用，停用账号仍保留「系统客服」通道并支持重购自动恢复",
+    "修复系统客服内点击「一键使用客服发送的授权码激活」偶发验签异常的问题，并全面升级官网边缘中继与云端接口安全策略"
   ],
   "minVersion": "1.0.0",
-  "sha256": "99277dfb7cb77cd36c9787e1f2068afb1514846b5cb13d1dd63aa22ee5b79d24"
+  "sha256": "dfbac95214cb742073841e5feb860f3a6b7d76e07cfb2b591eb3bfddb6dd0471"
 }
