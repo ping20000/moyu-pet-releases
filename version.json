@@ -1,23 +1,26 @@
 {
-  "version": "1.0.47",
-  "pubDate": "2026-12-06",
+  "version": "1.0.48",
+  "pubDate": "2026-12-07",
   "downloads": [
     {
       "name": "国内高速直链（推荐）",
-      "url": "https://moyupet.top/dl/v1.0.47/moyu-pet_1.0.47_x64-setup.exe",
+      "url": "https://moyupet.top/dl/v1.0.48/moyu-pet_1.0.48_x64-setup.exe",
       "recommended": true
     },
     {
       "name": "GitHub 官方直链",
-      "url": "https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.47/moyu-pet_1.0.47_x64-setup.exe"
+      "url": "https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.48/moyu-pet_1.0.48_x64-setup.exe"
     }
   ],
   "force": false,
-  "releasePage": "https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.47",
+  "releasePage": "https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.48",
   "notes": [
-    "悬浮按键气泡默认开启（进入密码框自动屏蔽，可在右键菜单随时开关）",
-    "修复无操作闲置时后台打盹/喝水/偷吃剧本定时发出咚咚背景音效的问题，仅保留动画气泡，主动互动音效不受影响"
+    "新增「默认桌宠 / 经典 36 帧」双模式自由切换：桌宠快捷控板与控制中心衣帽间均可一键切换，默认使用全新键鼠实动桌宠，同时完整保留原有经典 36 帧动作体系",
+    "修复已激活用户打开软件授权面板时左侧支付二维码停留在「生成专属支付码中...」的问题，并新增生成失败一键重试",
+    "优化全体桌宠默认装扮：默认关闭耳机佩戴档位、默认数位板外设、键盘默认面向桌宠，并默认开启打字机械轴音效",
+    "修复控制中心待机圆环、列表与经典动作图集中「玄墨纸灵」缺少手臂的问题，补齐完整广袖双手立绘与 16 套动画图集",
+    "修复直播桌宠捕获窗（绿幕/蓝幕）不显示按键气泡与纸灵讲道金文的问题，并支持窗口任意拉伸与最大化全屏等比例高清缩放"
   ],
   "minVersion": "1.0.0",
-  "sha256": "9db13955dbbc838bafb55063f5876089698660030bede98218844388f8340630"
+  "sha256": "99277dfb7cb77cd36c9787e1f2068afb1514846b5cb13d1dd63aa22ee5b79d24"
 }
