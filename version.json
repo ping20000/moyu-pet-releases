@@ -1,24 +1,24 @@
 {
-  "version": "1.0.50",
+  "version": "1.0.51",
   "pubDate": "2026-12-07",
   "downloads": [
     {
       "name": "国内高速直链（推荐）",
-      "url": "https://moyupet.top/dl/v1.0.50/moyu-pet_1.0.50_x64-setup.exe",
+      "url": "https://moyupet.top/dl/v1.0.51/moyu-pet_1.0.51_x64-setup.exe",
       "recommended": true
     },
     {
       "name": "GitHub 官方直链",
-      "url": "https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.50/moyu-pet_1.0.50_x64-setup.exe"
+      "url": "https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.51/moyu-pet_1.0.51_x64-setup.exe"
     }
   ],
   "force": false,
-  "releasePage": "https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.50",
+  "releasePage": "https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.51",
   "notes": [
-    "优化账号停用与封禁提示体验：新增控制中心居中弹窗、顶部常驻状态横幅、客服页提醒及桌宠端即时提示，并提升状态同步与窗口聚焦刷新灵敏度",
-    "修复账号停用或封禁状态下未选定页签时落回空白开场动画、以及停用升级为封禁时状态未即时刷新的问题",
-    "完善开源组件、字体、CC0 音效与桌宠社区灵感致谢声明，官网与客户端同步提供完整许可文本查阅入口"
+    "优化桌宠与衣橱视觉体验：移除桌宠右上角悬浮状态徽章，精简衣橱切换面板布局，并提升桌宠画布至 3× 超清渲染锐度",
+    "全面加固支付与授权激活链路：新增国内边缘查单中继与扫码被动自动监听（新购、续费、升永久均可手机直扫自动解锁），并强化跨电脑续费同步与永久版保级体验",
+    "完善账号管控与支付边界防护：被封禁账号禁用付款二维码避免误付，停用账号重购新单后即时刷新本地与原生管控状态"
   ],
   "minVersion": "1.0.0",
-  "sha256": "9f6bac9651bb4f803570a73e41db07310e13d375c2aa58c9ad28a71467ef52ea"
+  "sha256": "308f9deba4db2a9bf5a30c41582035ebc91ba0f405b05b043abdfa2aa70e57fa"
 }
