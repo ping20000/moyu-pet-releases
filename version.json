@@ -1,24 +1,24 @@
 {
-  "version": "1.0.53",
+  "version": "1.0.54",
   "pubDate": "2026-12-08",
   "downloads": [
     {
       "name": "国内高速直链（推荐）",
-      "url": "https://moyupet.top/dl/v1.0.53/moyu-pet_1.0.53_x64-setup.exe",
+      "url": "https://moyupet.top/dl/v1.0.54/moyu-pet_1.0.54_x64-setup.exe",
       "recommended": true
     },
     {
       "name": "GitHub 官方直链",
-      "url": "https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.53/moyu-pet_1.0.53_x64-setup.exe"
+      "url": "https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.54/moyu-pet_1.0.54_x64-setup.exe"
     }
   ],
   "force": false,
-  "releasePage": "https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.53",
+  "releasePage": "https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.54",
   "notes": [
-    "大模型接口全面升级：一套逻辑原生兼容 OpenAI、Google Gemini、Anthropic Claude 及各类反代/中转网关，只需填写极简域名或本机地址即可自动识别协议与回退路由",
-    "修复 Windows 开启系统代理（如 Clash / v2rayN）时客户端无法自动走系统代理的问题，同时保持本机与局域网反代直连不绕行",
-    "新增 Gemini / Claude / 豆包 / 智谱 / OpenRouter 服务商预设与本机免密反代支持，并加入 503/瞬断自动重试、Gemini 思考块过滤与脱敏中文报错诊断"
+    "大模型列表拉取智能过滤：自动剔除生图、语音/TTS、实时模态、视频、向量及专用工具等非文本对话模型，避免误选报错",
+    "新增拉取时同步实测可用性与延迟：并发轻量检测主力对话模型，实时标注可用/拥堵/不可用状态并自动优选最快可用模型，支持横向平铺面板一键切换",
+    "优化模型配置区布局并移除冗余快捷预设；同时将 503/429 瞬态拥堵自动退避重试升级为 2 次递增等待"
   ],
   "minVersion": "1.0.0",
-  "sha256": "ca76a226ee6f8c2dd897c37daa66071910ff5343ac3022312cea2236917b987f"
+  "sha256": "cbe02d1306cdb4d9755f5ae0680c1419526bb30d976d0421bad4c43ac62b86e8"
 }
