@@ -1,24 +1,24 @@
 {
-  "version": "1.0.52",
-  "pubDate": "2026-12-07",
+  "version": "1.0.53",
+  "pubDate": "2026-12-08",
   "downloads": [
     {
       "name": "国内高速直链（推荐）",
-      "url": "https://moyupet.top/dl/v1.0.52/moyu-pet_1.0.52_x64-setup.exe",
+      "url": "https://moyupet.top/dl/v1.0.53/moyu-pet_1.0.53_x64-setup.exe",
       "recommended": true
     },
     {
       "name": "GitHub 官方直链",
-      "url": "https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.52/moyu-pet_1.0.52_x64-setup.exe"
+      "url": "https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.53/moyu-pet_1.0.53_x64-setup.exe"
     }
   ],
   "force": false,
-  "releasePage": "https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.52",
+  "releasePage": "https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.53",
   "notes": [
-    "全新安装默认桌宠升级为「深蓝鲲鹏娘」（老用户本地已选桌宠与昵称配置完整保留，不受影响）",
-    "新增 5 大模块详细「🧭 本页引导」：覆盖「薪资与税务（7 步，含右侧抽屉全口径/排班/加班详解，免费与已付费用户均可随时查看）」、「工时与加班（含右侧工时设置抽屉）」、「皮肤与外观」、「个人知识库」与「岗位投递」",
-    "全面焕新原有新手引导与文案：清理过时「3D 动漫手办」描述并对齐 6 位实动桌宠双模式，修正简历体检说明，并在购买须知中补全扫码自动监听与激活码兑换指引"
+    "大模型接口全面升级：一套逻辑原生兼容 OpenAI、Google Gemini、Anthropic Claude 及各类反代/中转网关，只需填写极简域名或本机地址即可自动识别协议与回退路由",
+    "修复 Windows 开启系统代理（如 Clash / v2rayN）时客户端无法自动走系统代理的问题，同时保持本机与局域网反代直连不绕行",
+    "新增 Gemini / Claude / 豆包 / 智谱 / OpenRouter 服务商预设与本机免密反代支持，并加入 503/瞬断自动重试、Gemini 思考块过滤与脱敏中文报错诊断"
   ],
   "minVersion": "1.0.0",
-  "sha256": "489fd2045b4de63996e94b87c40e3bb7122ee023b13590fd2ed26d2205b7bdf4"
+  "sha256": "ca76a226ee6f8c2dd897c37daa66071910ff5343ac3022312cea2236917b987f"
 }
