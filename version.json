@@ -1,25 +1,25 @@
 {
-  "version": "1.0.57",
+  "version": "1.0.58",
   "pubDate": "2026-12-09",
+  "releaseDate": "2026-12-09",
+  "sha256": "6f9bc73da4008dcc9365a83844a8e4ab3dfb616df26b990439873e508ee27302",
   "downloads": [
     {
       "name": "国内高速直链（推荐）",
-      "url": "https://moyupet.top/dl/v1.0.57/moyu-pet_1.0.57_x64-setup.exe",
+      "url": "https://moyupet.top/dl/v1.0.58/moyu-pet_1.0.58_x64-setup.exe",
       "recommended": true
     },
     {
       "name": "GitHub 官方直链",
-      "url": "https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.57/moyu-pet_1.0.57_x64-setup.exe"
+      "url": "https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.58/moyu-pet_1.0.58_x64-setup.exe"
     }
   ],
   "force": false,
-  "releasePage": "https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.57",
+  "releasePage": "https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.58",
   "notes": [
-    "直播桌宠捕获窗新增「同步桌面 1:1」尺寸模式，与桌面桌宠缩放比例保持完全一致，同时保留「铺满」模式自由切换",
-    "直播桌宠捕获窗完整同步桌面悬浮入账卡片、摸鱼气泡、待办浮层与加班提示，支持「跟随桌面 / 常驻 / 仅宠」三档显示",
-    "直播桌宠捕获窗新增「隐藏金额」防泄密开关（屏蔽秒薪与金额数字，保留进度条与倒计时）及 4 种绿幕/蓝幕/品红/暗色背景",
-    "同步镜像桌面眼神跟随、打字脉冲、摸头抚摸、戳一戳、小键盘点击、拖拽晃动、36 帧动作表、本地自定义皮肤与换班剧场动画"
+    "紧急修复启动后跨窗口账号回执重复写入导致的整机卡顿、桌宠无法拖拽与秒薪卡片无法弹出问题",
+    "未打开直播桌宠捕获窗时自动暂停后台 60fps 渲染与定时器，大幅降低待机 CPU/GPU 占用",
+    "将原生授权验签与凭据库读取迁移至异步线程池，避免阻塞 Windows 主 UI 线程"
   ],
-  "minVersion": "1.0.0",
-  "sha256": "11c88f43597596d296dab81865427d942028b450b235217419fd6ac62a15d257"
+  "minVersion": "1.0.0"
 }
