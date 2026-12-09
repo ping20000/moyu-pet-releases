@@ -1,24 +1,25 @@
 {
-  "version": "1.0.55",
-  "pubDate": "2026-12-08",
+  "version": "1.0.56",
+  "pubDate": "2026-12-09",
   "downloads": [
     {
       "name": "国内高速直链（推荐）",
-      "url": "https://moyupet.top/dl/v1.0.55/moyu-pet_1.0.55_x64-setup.exe",
+      "url": "https://moyupet.top/dl/v1.0.56/moyu-pet_1.0.56_x64-setup.exe",
       "recommended": true
     },
     {
       "name": "GitHub 官方直链",
-      "url": "https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.55/moyu-pet_1.0.55_x64-setup.exe"
+      "url": "https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.56/moyu-pet_1.0.56_x64-setup.exe"
     }
   ],
   "force": false,
-  "releasePage": "https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.55",
+  "releasePage": "https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.56",
   "notes": [
-    "侧边收纳体验修复：贴边收纳状态下支持透明区域智能鼠标穿透，防止隐藏态误触桌宠，同时收拢气泡、烟圈粒子与操作面板锚点",
-    "默认桌宠缩放调整为 80%（首次安装、恢复默认与切换皮肤均默认更紧凑协调的 80% 桌面占比）",
-    "全面流畅度与功耗优化：减少输入监控与高频 IPC 重渲染开销，贴边隐藏后自动暂停非必要动效轮询，降低后台 CPU 与内存占用"
+    "修复控制中心「皮肤与外观」切换角色回弹锁定与保存竞态，支持即点即切并同步修复大模型配置加密封存时机",
+    "修复桌宠右键控板「不透明度」与「按键 / 换班剧场音量」滑块锁定回弹问题，拖动实时预览生效",
+    "修复系统设置修改全局热键（老板键 / 快捷输入键）保存失败问题，并支持重启自动恢复自定义热键",
+    "修复提醒历史跨窗口不自动刷新、快捷控板关闭开机自启被重置、桌宠高频重复鉴权及 MCP 完成待办缺少完成时间等问题"
   ],
   "minVersion": "1.0.0",
-  "sha256": "903730ed4b039aa321e1c2cfc00834cdb3b3133adde957e916f8418bf6f18427"
+  "sha256": "1e2773cb224bfceb3abab6c245222ee17a14e182066c8f7daae47a6e92c775a4"
 }
