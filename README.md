@@ -1,8 +1,8 @@
 # 天命打工人系统 (MoyuPet) · Windows 职场桌宠官方发布仓库
 
 - **官方网站**：[https://moyupet.top](https://moyupet.top)
-- **当前正式版**：`v1.0.58`（2026-12-09 发布，Windows 10 / 11 x64 安装包，约 `25.8 MB`）
-- **最新版本下载**：[前往 Releases 页面](https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.58)
+- **当前正式版**：`v1.0.59`（2026-12-09 发布，Windows 10 / 11 x64 安装包，约 `25.8 MB`）
+- **最新版本下载**：[前往 Releases 页面](https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.59)
 
 > 本仓库仅公开托管《天命打工人系统 (MoyuPet)》的静态版本清单（`version.json`）、配置信息与 Windows 正式版安装包（GitHub Releases），不包含客户端源代码或任何密钥。
 
@@ -15,24 +15,24 @@
 - **AI 狗头军师与汇报整理**：支持接入自己常用的大模型 API（DeepSeek、Google Gemini、Anthropic Claude、Kimi、通义千问、豆包、智谱及本地 Ollama / 各类 OpenAI 兼容反代网关，支持 Windows 系统代理直通），协助整理工作待办、周日报并导出 16:9 述职 `.pptx`，以及基于过往项目经历生成 PDF / Word / HTML 简历。
 - **6 位实动桌宠与隐私护盾**：内置深蓝鲲鹏娘、元气豆芽妹、星芒双子少女、赤橙逻辑大小姐、翠影全能前辈、元气柴犬；支持键鼠交互、输密码自动捂眼遮蔽、全屏游戏自动降频、`Ctrl+Alt+H` 一键老板键隐形，以及纯本机 `127.0.0.1` OBS 透明直播源与 MCP 联动。
 
-## 下载与校验 (v1.0.58)
+## 下载与校验 (v1.0.59)
 
 | 下载通道 | 地址 |
 |---|---|
-| 官网国内直链（推荐） | [moyu-pet_1.0.58_x64-setup.exe (moyupet.top)](https://moyupet.top/dl/v1.0.58/moyu-pet_1.0.58_x64-setup.exe) |
-| GitHub 官方直链 | [moyu-pet_1.0.58_x64-setup.exe (GitHub Releases)](https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.58/moyu-pet_1.0.58_x64-setup.exe) |
+| 官网国内直链（推荐） | [moyu-pet_1.0.59_x64-setup.exe (moyupet.top)](https://moyupet.top/dl/v1.0.59/moyu-pet_1.0.59_x64-setup.exe) |
+| GitHub 官方直链 | [moyu-pet_1.0.59_x64-setup.exe (GitHub Releases)](https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.59/moyu-pet_1.0.59_x64-setup.exe) |
 | 官网在线试玩与功能介绍 | [https://moyupet.top](https://moyupet.top) |
 
-- **SHA-256 校验值 (`v1.0.58`)**：`6f9bc73da4008dcc9365a83844a8e4ab3dfb616df26b990439873e508ee27302`
+- **SHA-256 校验值 (`v1.0.59`)**：`f1003fab4608167f09cad244d012bad8fbb93ffcc2acd47244075dbdad3d7499`
 - PowerShell 核验命令：
   ```powershell
-  Get-FileHash .\moyu-pet_1.0.58_x64-setup.exe -Algorithm SHA256
+  Get-FileHash .\moyu-pet_1.0.59_x64-setup.exe -Algorithm SHA256
   ```
 
-### v1.0.58 更新日志
-- 紧急修复启动后跨窗口账号回执重复写入导致的整机卡顿、桌宠无法拖拽与秒薪卡片无法弹出问题
-- 未打开直播桌宠捕获窗时自动暂停后台 60fps 渲染与定时器，大幅降低待机 CPU/GPU 占用
-- 将原生授权验签与凭据库读取迁移至异步线程池，避免阻塞 Windows 主 UI 线程
+### v1.0.59 更新日志
+- 深度优化 144Hz/240Hz 高刷屏与待机性能：工位/经典模式严格 60FPS 封顶、静息无操作自动降频至 24FPS，大幅降低风扇转速与 GPU 占用
+- 隐藏的控制中心星空、皮肤衣帽间预览与未打开的直播桌宠窗口彻底停表与懒加载，显著降低后台 CPU/GPU 与内存占用，并移除每帧鼠标模糊重绘
+- 移除桌宠头顶粉红横条安抚进度条，保持界面简洁（安抚消气与爱心反馈正常保留）
 
 ## 隐私与安全说明
 
