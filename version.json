@@ -1,25 +1,25 @@
 {
-  "version": "1.0.58",
+  "version": "1.0.59",
   "pubDate": "2026-12-09",
   "releaseDate": "2026-12-09",
-  "sha256": "6f9bc73da4008dcc9365a83844a8e4ab3dfb616df26b990439873e508ee27302",
+  "sha256": "f1003fab4608167f09cad244d012bad8fbb93ffcc2acd47244075dbdad3d7499",
   "downloads": [
     {
       "name": "国内高速直链（推荐）",
-      "url": "https://moyupet.top/dl/v1.0.58/moyu-pet_1.0.58_x64-setup.exe",
+      "url": "https://moyupet.top/dl/v1.0.59/moyu-pet_1.0.59_x64-setup.exe",
       "recommended": true
     },
     {
       "name": "GitHub 官方直链",
-      "url": "https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.58/moyu-pet_1.0.58_x64-setup.exe"
+      "url": "https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.59/moyu-pet_1.0.59_x64-setup.exe"
     }
   ],
   "force": false,
-  "releasePage": "https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.58",
+  "releasePage": "https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.59",
   "notes": [
-    "紧急修复启动后跨窗口账号回执重复写入导致的整机卡顿、桌宠无法拖拽与秒薪卡片无法弹出问题",
-    "未打开直播桌宠捕获窗时自动暂停后台 60fps 渲染与定时器，大幅降低待机 CPU/GPU 占用",
-    "将原生授权验签与凭据库读取迁移至异步线程池，避免阻塞 Windows 主 UI 线程"
+    "深度优化 144Hz/240Hz 高刷屏与待机性能：工位/经典模式严格 60FPS 封顶、静息无操作自动降频至 24FPS，大幅降低风扇转速与 GPU 占用",
+    "隐藏的控制中心星空、皮肤衣帽间预览与未打开的直播桌宠窗口彻底停表与懒加载，显著降低后台 CPU/GPU 与内存占用，并移除每帧鼠标模糊重绘",
+    "移除桌宠头顶粉红横条安抚进度条，保持界面简洁（安抚消气与爱心反馈正常保留）"
   ],
   "minVersion": "1.0.0"
 }
