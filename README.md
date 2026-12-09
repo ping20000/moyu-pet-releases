@@ -1,8 +1,8 @@
 # 天命打工人系统 (MoyuPet) · Windows 职场桌宠官方发布仓库
 
 - **官方网站**：[https://moyupet.top](https://moyupet.top)
-- **当前正式版**：`v1.0.54`（2026-12-08 发布，Windows 10 / 11 x64 安装包，约 `25.8 MB`）
-- **最新版本下载**：[前往 Releases 页面](https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.54)
+- **当前正式版**：`v1.0.55`（2026-12-08 发布，Windows 10 / 11 x64 安装包，约 `25.8 MB`）
+- **最新版本下载**：[前往 Releases 页面](https://github.com/ping20000/moyu-pet-releases/releases/tag/v1.0.55)
 
 > 本仓库仅公开托管《天命打工人系统 (MoyuPet)》的静态版本清单（`version.json`）、配置信息与 Windows 正式版安装包（GitHub Releases），不包含客户端源代码或任何密钥。
 
@@ -15,18 +15,18 @@
 - **AI 狗头军师与汇报整理**：支持接入自己常用的大模型 API（DeepSeek、Google Gemini、Anthropic Claude、Kimi、通义千问、豆包、智谱及本地 Ollama / 各类 OpenAI 兼容反代网关，支持 Windows 系统代理直通），协助整理工作待办、周日报并导出 16:9 述职 `.pptx`，以及基于过往项目经历生成 PDF / Word / HTML 简历。
 - **6 位实动桌宠与隐私护盾**：内置深蓝鲲鹏娘、元气豆芽妹、星芒双子少女、赤橙逻辑大小姐、翠影全能前辈、元气柴犬；支持键鼠交互、输密码自动捂眼遮蔽、全屏游戏自动降频、`Ctrl+Alt+H` 一键老板键隐形，以及纯本机 `127.0.0.1` OBS 透明直播源与 MCP 联动。
 
-## 下载与校验 (v1.0.54)
+## 下载与校验 (v1.0.55)
 
 | 下载通道 | 地址 |
 |---|---|
-| 官网国内直链（推荐） | [moyu-pet_1.0.54_x64-setup.exe (moyupet.top)](https://moyupet.top/dl/v1.0.54/moyu-pet_1.0.54_x64-setup.exe) |
-| GitHub 官方直链 | [moyu-pet_1.0.54_x64-setup.exe (GitHub Releases)](https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.54/moyu-pet_1.0.54_x64-setup.exe) |
+| 官网国内直链（推荐） | [moyu-pet_1.0.55_x64-setup.exe (moyupet.top)](https://moyupet.top/dl/v1.0.55/moyu-pet_1.0.55_x64-setup.exe) |
+| GitHub 官方直链 | [moyu-pet_1.0.55_x64-setup.exe (GitHub Releases)](https://github.com/ping20000/moyu-pet-releases/releases/download/v1.0.55/moyu-pet_1.0.55_x64-setup.exe) |
 | 官网在线试玩与功能介绍 | [https://moyupet.top](https://moyupet.top) |
 
-- **SHA-256 校验值 (`v1.0.54`)**：`cbe02d1306cdb4d9755f5ae0680c1419526bb30d976d0421bad4c43ac62b86e8`
+- **SHA-256 校验值 (`v1.0.55`)**：`903730ed4b039aa321e1c2cfc00834cdb3b3133adde957e916f8418bf6f18427`
 - PowerShell 核验命令：
   ```powershell
-  Get-FileHash .\moyu-pet_1.0.54_x64-setup.exe -Algorithm SHA256
+  Get-FileHash .\moyu-pet_1.0.55_x64-setup.exe -Algorithm SHA256
   ```
 
 ## 隐私与安全说明
